@@ -1,0 +1,13 @@
+name: xai-call
+description: '自动封装: xai-call.sh'
+type: shell
+entry: xai-call.sh
+params:
+  XAI_PROXY:
+    type: string
+    required: true
+    description: '来源: env/candidate'
+timeout: 300
+risk: medium
+approval: manual
+generated_by: legacybridge-pipeline/phase0

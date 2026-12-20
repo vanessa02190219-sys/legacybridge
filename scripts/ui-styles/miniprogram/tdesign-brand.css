@@ -1,0 +1,13 @@
+/* 来源: Tencent/tdesign | 腾讯企业级 tdesign，品牌蓝 0052d9，小程序官方组件库之一 */
+:root.tdesign-brand {
+  --bg: #f3f3f3;
+  --panel: #ffffff;
+  --panel2: #f8f8f8;
+  --text: rgba(0,0,0,0.9);
+  --text2: rgba(0,0,0,0.4);
+  --accent: #0052d9;
+  --accent-weak: #ecf2fe;
+  --line: #e7e7e7;
+  --radius: 9px;
+  --on-accent: #fff;
+}

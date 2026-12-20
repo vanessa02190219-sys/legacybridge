@@ -1,0 +1,13 @@
+/* 来源: element-plus/element-plus | 饿了么 Element，锐利 4px 圆角，传统后台风 */
+:root.element-warm {
+  --bg: #f8f9fb;
+  --panel: #ffffff;
+  --panel2: #f5f7fa;
+  --text: #303133;
+  --text2: #909399;
+  --accent: #409eff;
+  --accent-weak: #ecf5ff;
+  --line: #e4e7ed;
+  --radius: 4px;
+  --on-accent: #fff;
+}

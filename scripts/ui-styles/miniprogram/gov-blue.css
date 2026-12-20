@@ -1,0 +1,13 @@
+/* 来源: tdesign-miniprogram 政务实践 | 政务小程序惯例：沉稳蓝 + 冷白，圆角收敛 */
+:root.gov-blue {
+  --bg: #f0f4f8;
+  --panel: #ffffff;
+  --panel2: #eef2f6;
+  --text: #1a2b4c;
+  --text2: #5a6e8c;
+  --accent: #2f6bff;
+  --accent-weak: #e8f0ff;
+  --line: #d8e0ea;
+  --radius: 6px;
+  --on-accent: #fff;
+}

@@ -1,0 +1,13 @@
+/* 来源: didi/cube-ui | 滴滴出行橙 fc9153，打车/出行氛围 */
+:root.cube-orange {
+  --bg: #ffffff;
+  --panel: #ffffff;
+  --panel2: #fafafa;
+  --text: #333333;
+  --text2: #999999;
+  --accent: #fc9153;
+  --accent-weak: #fff3e8;
+  --line: #ebebeb;
+  --radius: 4px;
+  --on-accent: #fff;
+}

@@ -1,0 +1,11 @@
+name: news-crawler-production
+description: '自动封装: news-crawler-production.py'
+type: python
+entry: news-crawler-production.py
+params: {}
+timeout: 300
+risk: low
+approval: auto
+generated_by: legacybridge-pipeline/phase0
+invocation: batch
+frontend_hint: 单次批处理：前端显示「执行」按钮 + 结果预览

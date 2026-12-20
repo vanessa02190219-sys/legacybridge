@@ -1,0 +1,13 @@
+/* 来源: WeChat 官方菜单栏规范 | 公众号自定义菜单绿 1aad19，轻量层次 */
+:root.mp-menu {
+  --bg: #f7f7f7;
+  --panel: #ffffff;
+  --panel2: #efefef;
+  --text: #191919;
+  --text2: #7f7f7f;
+  --accent: #1aad19;
+  --accent-weak: #e8f8e8;
+  --line: #e5e5e5;
+  --radius: 6px;
+  --on-accent: #fff;
+}

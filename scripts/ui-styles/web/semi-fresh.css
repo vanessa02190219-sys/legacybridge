@@ -1,0 +1,13 @@
+/* 来源: DouyinFE/semi-design | 抖音 Semi，更亮的蓝 + 10px 大圆角，呼吸感强 */
+:root.semi-fresh {
+  --bg: #f9f9fa;
+  --panel: #ffffff;
+  --panel2: #f2f3f5;
+  --text: #1c1f23;
+  --text2: #646e78;
+  --accent: #0064fa;
+  --accent-weak: #eaf2ff;
+  --line: #e1e4e8;
+  --radius: 10px;
+  --on-accent: #fff;
+}

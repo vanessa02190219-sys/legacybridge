@@ -1,0 +1,13 @@
+/* 来源: Tencent/weui（care 主题，官方无障碍色） | 取自 weui care-light.less 真实值，品牌绿更饱和，对比更高 */
+:root.care-brand {
+  --bg: #ededed;
+  --panel: #ffffff;
+  --panel2: #f7f7f7;
+  --text: #000000;
+  --text2: rgba(0,0,0,0.6);
+  --accent: #018942;
+  --accent-weak: #b4ecce;
+  --line: rgba(0,0,0,0.1);
+  --radius: 8px;
+  --on-accent: #fff;
+}

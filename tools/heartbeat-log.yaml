@@ -1,0 +1,19 @@
+name: heartbeat-log
+description: '心跳日志追加：子命令 begin/check/action/note/end + 内容'
+type: shell
+entry: heartbeat-log.sh
+params:
+  cmd:
+    type: string
+    required: true
+    description: '子命令: begin=开始 / check=检查 / action=动作 / note=任意一行 / end=结束'
+    enum: [begin, check, action, note, end]
+  body:
+    type: string
+    required: false
+    description: '日志内容（begin/end 不需要）'
+timeout: 60
+risk: low
+approval: auto
+generated_by: legacybridge-pipeline/phase0
+reviewed_by: nix-2026-12-18

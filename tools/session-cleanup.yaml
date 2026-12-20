@@ -1,0 +1,12 @@
+name: session-cleanup
+description: '自动封装: session-cleanup.sh'
+type: shell
+entry: session-cleanup.sh
+params: {}
+timeout: 300
+risk: medium
+approval: manual
+generated_by: legacybridge-pipeline/phase0
+audit_credentials:
+- '(开源脱敏) 凭据已移至环境变量，见 .env.example'
+audit_warning: 发现 1 处凭据硬编码，接入前必须先移入环境变量/密钥库

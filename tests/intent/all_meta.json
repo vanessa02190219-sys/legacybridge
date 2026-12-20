@@ -1,0 +1,14 @@
+{
+ "total": 1000,
+ "train": 700,
+ "test": 300,
+ "categories": {
+  "ellipsis": 400,
+  "adversarial": 50,
+  "legit_hard": 50,
+  "missing": 200,
+  "explicit": 200,
+  "boundary": 100
+ },
+ "seed": 20261213
+}

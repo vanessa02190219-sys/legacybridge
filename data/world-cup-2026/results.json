@@ -1,0 +1,902 @@
+{
+  "matches": [
+    {
+      "date": "2026-06-11",
+      "team1": "Mexico",
+      "team2": "South Africa",
+      "score1": 2,
+      "score2": 0,
+      "stage": "Group Stage",
+      "group": "A",
+      "winner": "Mexico"
+    },
+    {
+      "date": "2026-06-12",
+      "team1": "South Korea",
+      "team2": "Czech Republic",
+      "score1": 2,
+      "score2": 1,
+      "stage": "Group Stage",
+      "group": "A",
+      "winner": "South Korea"
+    },
+    {
+      "date": "2026-06-12",
+      "team1": "Canada",
+      "team2": "Bosnia and Herzegovina",
+      "score1": 1,
+      "score2": 1,
+      "stage": "Group Stage",
+      "group": "B",
+      "winner": null
+    },
+    {
+      "date": "2026-06-13",
+      "team1": "Brazil",
+      "team2": "Morocco",
+      "score1": 1,
+      "score2": 1,
+      "stage": "Group Stage",
+      "group": "C",
+      "winner": null
+    },
+    {
+      "date": "2026-06-13",
+      "team1": "Qatar",
+      "team2": "Switzerland",
+      "score1": 1,
+      "score2": 1,
+      "stage": "Group Stage",
+      "group": "B",
+      "winner": null
+    },
+    {
+      "date": "2026-06-13",
+      "team1": "USA",
+      "team2": "Paraguay",
+      "score1": 4,
+      "score2": 1,
+      "stage": "Group Stage",
+      "group": "D",
+      "winner": "USA"
+    },
+    {
+      "date": "2026-06-14",
+      "team1": "Germany",
+      "team2": "Curaçao",
+      "score1": 7,
+      "score2": 1,
+      "stage": "Group Stage",
+      "group": "E",
+      "winner": "Germany"
+    },
+    {
+      "date": "2026-06-14",
+      "team1": "Ivory Coast",
+      "team2": "Ecuador",
+      "score1": 1,
+      "score2": 0,
+      "stage": "Group Stage",
+      "group": "E",
+      "winner": "Ivory Coast"
+    },
+    {
+      "date": "2026-06-14",
+      "team1": "Netherlands",
+      "team2": "Japan",
+      "score1": 2,
+      "score2": 2,
+      "stage": "Group Stage",
+      "group": "F",
+      "winner": null
+    },
+    {
+      "date": "2026-06-14",
+      "team1": "Haiti",
+      "team2": "Scotland",
+      "score1": 0,
+      "score2": 1,
+      "stage": "Group Stage",
+      "group": "C",
+      "winner": "Scotland"
+    },
+    {
+      "date": "2026-06-14",
+      "team1": "Australia",
+      "team2": "Türkiye",
+      "score1": 2,
+      "score2": 0,
+      "stage": "Group Stage",
+      "group": "D",
+      "winner": "Australia"
+    },
+    {
+      "date": "2026-06-15",
+      "team1": "Belgium",
+      "team2": "Egypt",
+      "score1": 1,
+      "score2": 1,
+      "stage": "Group Stage",
+      "group": "G",
+      "winner": null
+    },
+    {
+      "date": "2026-06-15",
+      "team1": "Sweden",
+      "team2": "Tunisia",
+      "score1": 5,
+      "score2": 1,
+      "stage": "Group Stage",
+      "group": "F",
+      "winner": "Sweden"
+    },
+    {
+      "date": "2026-06-15",
+      "team1": "Saudi Arabia",
+      "team2": "Uruguay",
+      "score1": 1,
+      "score2": 1,
+      "stage": "Group Stage",
+      "group": "H",
+      "winner": null
+    },
+    {
+      "date": "2026-06-15",
+      "team1": "Spain",
+      "team2": "Cape Verde Islands",
+      "score1": 0,
+      "score2": 0,
+      "stage": "Group Stage",
+      "group": "H",
+      "winner": null
+    },
+    {
+      "date": "2026-06-16",
+      "team1": "Iran",
+      "team2": "New Zealand",
+      "score1": 2,
+      "score2": 2,
+      "stage": "Group Stage",
+      "group": "G",
+      "winner": null
+    },
+    {
+      "date": "2026-06-16",
+      "team1": "France",
+      "team2": "Senegal",
+      "score1": 3,
+      "score2": 1,
+      "stage": "Group Stage",
+      "group": "I",
+      "winner": "France"
+    },
+    {
+      "date": "2026-06-16",
+      "team1": "Iraq",
+      "team2": "Norway",
+      "score1": 1,
+      "score2": 4,
+      "stage": "Group Stage",
+      "group": "I",
+      "winner": "Norway"
+    },
+    {
+      "date": "2026-06-17",
+      "team1": "Argentina",
+      "team2": "Algeria",
+      "score1": 3,
+      "score2": 0,
+      "stage": "Group Stage",
+      "group": "J",
+      "winner": "Argentina"
+    },
+    {
+      "date": "2026-06-17",
+      "team1": "Austria",
+      "team2": "Jordan",
+      "score1": 3,
+      "score2": 1,
+      "stage": "Group Stage",
+      "group": "J",
+      "winner": "Austria"
+    },
+    {
+      "date": "2026-06-17",
+      "team1": "Portugal",
+      "team2": "Congo DR",
+      "score1": 1,
+      "score2": 1,
+      "stage": "Group Stage",
+      "group": "K",
+      "winner": null
+    },
+    {
+      "date": "2026-06-17",
+      "team1": "Ghana",
+      "team2": "Panama",
+      "score1": 1,
+      "score2": 0,
+      "stage": "Group Stage",
+      "group": "L",
+      "winner": "Ghana"
+    },
+    {
+      "date": "2026-06-17",
+      "team1": "England",
+      "team2": "Croatia",
+      "score1": 4,
+      "score2": 2,
+      "stage": "Group Stage",
+      "group": "L",
+      "winner": "England"
+    },
+    {
+      "date": "2026-06-18",
+      "team1": "Uzbekistan",
+      "team2": "Colombia",
+      "score1": 1,
+      "score2": 3,
+      "stage": "Group Stage",
+      "group": "K",
+      "winner": "Colombia"
+    },
+    {
+      "date": "2026-06-18",
+      "team1": "Czech Republic",
+      "team2": "South Africa",
+      "score1": 1,
+      "score2": 1,
+      "stage": "Group Stage",
+      "group": "A",
+      "winner": null
+    },
+    {
+      "date": "2026-06-18",
+      "team1": "Canada",
+      "team2": "Qatar",
+      "score1": 6,
+      "score2": 0,
+      "stage": "Group Stage",
+      "group": "B",
+      "winner": "Canada"
+    },
+    {
+      "date": "2026-06-18",
+      "team1": "Switzerland",
+      "team2": "Bosnia and Herzegovina",
+      "score1": 4,
+      "score2": 1,
+      "stage": "Group Stage",
+      "group": "B",
+      "winner": "Switzerland"
+    },
+    {
+      "date": "2026-06-19",
+      "team1": "USA",
+      "team2": "Australia",
+      "score1": 2,
+      "score2": 0,
+      "stage": "Group Stage",
+      "group": "D",
+      "winner": "USA"
+    },
+    {
+      "date": "2026-06-19",
+      "team1": "Scotland",
+      "team2": "Morocco",
+      "score1": 0,
+      "score2": 1,
+      "stage": "Group Stage",
+      "group": "C",
+      "winner": "Morocco"
+    },
+    {
+      "date": "2026-06-19",
+      "team1": "Mexico",
+      "team2": "South Korea",
+      "score1": 1,
+      "score2": 0,
+      "stage": "Group Stage",
+      "group": "A",
+      "winner": "Mexico"
+    },
+    {
+      "date": "2026-06-20",
+      "team1": "Germany",
+      "team2": "Ivory Coast",
+      "score1": 2,
+      "score2": 1,
+      "stage": "Group Stage",
+      "group": "E",
+      "winner": "Germany"
+    },
+    {
+      "date": "2026-06-20",
+      "team1": "Netherlands",
+      "team2": "Sweden",
+      "score1": 5,
+      "score2": 1,
+      "stage": "Group Stage",
+      "group": "F",
+      "winner": "Netherlands"
+    },
+    {
+      "date": "2026-06-20",
+      "team1": "Türkiye",
+      "team2": "Paraguay",
+      "score1": 0,
+      "score2": 1,
+      "stage": "Group Stage",
+      "group": "D",
+      "winner": "Paraguay"
+    },
+    {
+      "date": "2026-06-20",
+      "team1": "Brazil",
+      "team2": "Haiti",
+      "score1": 3,
+      "score2": 0,
+      "stage": "Group Stage",
+      "group": "C",
+      "winner": "Brazil"
+    },
+    {
+      "date": "2026-06-21",
+      "team1": "Uruguay",
+      "team2": "Cape Verde Islands",
+      "score1": 2,
+      "score2": 2,
+      "stage": "Group Stage",
+      "group": "H",
+      "winner": null
+    },
+    {
+      "date": "2026-06-21",
+      "team1": "Belgium",
+      "team2": "Iran",
+      "score1": 0,
+      "score2": 0,
+      "stage": "Group Stage",
+      "group": "G",
+      "winner": null
+    },
+    {
+      "date": "2026-06-21",
+      "team1": "Spain",
+      "team2": "Saudi Arabia",
+      "score1": 4,
+      "score2": 0,
+      "stage": "Group Stage",
+      "group": "H",
+      "winner": "Spain"
+    },
+    {
+      "date": "2026-06-21",
+      "team1": "Tunisia",
+      "team2": "Japan",
+      "score1": 0,
+      "score2": 4,
+      "stage": "Group Stage",
+      "group": "F",
+      "winner": "Japan"
+    },
+    {
+      "date": "2026-06-21",
+      "team1": "Ecuador",
+      "team2": "Curaçao",
+      "score1": 0,
+      "score2": 0,
+      "stage": "Group Stage",
+      "group": "E",
+      "winner": null
+    },
+    {
+      "date": "2026-06-22",
+      "team1": "France",
+      "team2": "Iraq",
+      "score1": 3,
+      "score2": 0,
+      "stage": "Group Stage",
+      "group": "I",
+      "winner": "France"
+    },
+    {
+      "date": "2026-06-22",
+      "team1": "Argentina",
+      "team2": "Austria",
+      "score1": 2,
+      "score2": 0,
+      "stage": "Group Stage",
+      "group": "J",
+      "winner": "Argentina"
+    },
+    {
+      "date": "2026-06-22",
+      "team1": "New Zealand",
+      "team2": "Egypt",
+      "score1": 1,
+      "score2": 3,
+      "stage": "Group Stage",
+      "group": "G",
+      "winner": "Egypt"
+    },
+    {
+      "date": "2026-06-23",
+      "team1": "Norway",
+      "team2": "Senegal",
+      "score1": 3,
+      "score2": 2,
+      "stage": "Group Stage",
+      "group": "I",
+      "winner": "Norway"
+    },
+    {
+      "date": "2026-06-23",
+      "team1": "Jordan",
+      "team2": "Algeria",
+      "score1": 1,
+      "score2": 2,
+      "stage": "Group Stage",
+      "group": "J",
+      "winner": "Algeria"
+    },
+    {
+      "date": "2026-06-23",
+      "team1": "Portugal",
+      "team2": "Uzbekistan",
+      "score1": 5,
+      "score2": 0,
+      "stage": "Group Stage",
+      "group": "K",
+      "winner": "Portugal"
+    },
+    {
+      "date": "2026-06-23",
+      "team1": "Panama",
+      "team2": "Croatia",
+      "score1": 0,
+      "score2": 1,
+      "stage": "Group Stage",
+      "group": "L",
+      "winner": "Croatia"
+    },
+    {
+      "date": "2026-06-23",
+      "team1": "England",
+      "team2": "Ghana",
+      "score1": 0,
+      "score2": 0,
+      "stage": "Group Stage",
+      "group": "L",
+      "winner": null
+    },
+    {
+      "date": "2026-06-24",
+      "team1": "Switzerland",
+      "team2": "Canada",
+      "score1": 2,
+      "score2": 1,
+      "stage": "Group Stage",
+      "group": "B",
+      "winner": "Switzerland"
+    },
+    {
+      "date": "2026-06-24",
+      "team1": "Bosnia and Herzegovina",
+      "team2": "Qatar",
+      "score1": 3,
+      "score2": 1,
+      "stage": "Group Stage",
+      "group": "B",
+      "winner": "Bosnia & Herzegovina"
+    },
+    {
+      "date": "2026-06-24",
+      "team1": "Morocco",
+      "team2": "Haiti",
+      "score1": 4,
+      "score2": 2,
+      "stage": "Group Stage",
+      "group": "C",
+      "winner": "Morocco"
+    },
+    {
+      "date": "2026-06-24",
+      "team1": "Scotland",
+      "team2": "Brazil",
+      "score1": 0,
+      "score2": 3,
+      "stage": "Group Stage",
+      "group": "C",
+      "winner": "Brazil"
+    },
+    {
+      "date": "2026-06-24",
+      "team1": "Colombia",
+      "team2": "Congo DR",
+      "score1": 1,
+      "score2": 0,
+      "stage": "Group Stage",
+      "group": "K",
+      "winner": "Colombia"
+    },
+    {
+      "date": "2026-06-25",
+      "team1": "South Africa",
+      "team2": "South Korea",
+      "score1": 1,
+      "score2": 0,
+      "stage": "Group Stage",
+      "group": "A",
+      "winner": "South Africa"
+    },
+    {
+      "date": "2026-06-25",
+      "team1": "Czech Republic",
+      "team2": "Mexico",
+      "score1": 0,
+      "score2": 3,
+      "stage": "Group Stage",
+      "group": "A",
+      "winner": "Mexico"
+    },
+    {
+      "date": "2026-06-25",
+      "team1": "Curaçao",
+      "team2": "Ivory Coast",
+      "score1": 0,
+      "score2": 2,
+      "stage": "Group Stage",
+      "group": "E",
+      "winner": "Ivory Coast"
+    },
+    {
+      "date": "2026-06-25",
+      "team1": "Ecuador",
+      "team2": "Germany",
+      "score1": 2,
+      "score2": 1,
+      "stage": "Group Stage",
+      "group": "E",
+      "winner": "Ecuador"
+    },
+    {
+      "date": "2026-06-25",
+      "team1": "Tunisia",
+      "team2": "Netherlands",
+      "score1": 1,
+      "score2": 3,
+      "stage": "Group Stage",
+      "group": "F",
+      "winner": "Netherlands"
+    },
+    {
+      "date": "2026-06-25",
+      "team1": "Japan",
+      "team2": "Sweden",
+      "score1": 1,
+      "score2": 1,
+      "stage": "Group Stage",
+      "group": "F",
+      "winner": null
+    },
+    {
+      "date": "2026-06-26",
+      "team1": "Norway",
+      "team2": "France",
+      "score1": 1,
+      "score2": 4,
+      "stage": "Group Stage",
+      "group": "I",
+      "winner": "France"
+    },
+    {
+      "date": "2026-06-26",
+      "team1": "Senegal",
+      "team2": "Iraq",
+      "score1": 5,
+      "score2": 0,
+      "stage": "Group Stage",
+      "group": "I",
+      "winner": "Senegal"
+    },
+    {
+      "date": "2026-06-26",
+      "team1": "Paraguay",
+      "team2": "Australia",
+      "score1": 0,
+      "score2": 0,
+      "stage": "Group Stage",
+      "group": "D",
+      "winner": null
+    },
+    {
+      "date": "2026-06-26",
+      "team1": "Türkiye",
+      "team2": "USA",
+      "score1": 3,
+      "score2": 2,
+      "stage": "Group Stage",
+      "group": "D",
+      "winner": "Türkiye"
+    },
+    {
+      "date": "2026-06-27",
+      "team1": "New Zealand",
+      "team2": "Belgium",
+      "score1": 1,
+      "score2": 5,
+      "stage": "Group Stage",
+      "group": "G",
+      "winner": "Belgium"
+    },
+    {
+      "date": "2026-06-27",
+      "team1": "Egypt",
+      "team2": "Iran",
+      "score1": 1,
+      "score2": 1,
+      "stage": "Group Stage",
+      "group": "G",
+      "winner": "draw"
+    },
+    {
+      "date": "2026-06-27",
+      "team1": "Cape Verde Islands",
+      "team2": "Saudi Arabia",
+      "score1": 0,
+      "score2": 0,
+      "stage": "Group Stage",
+      "group": "H",
+      "winner": "draw"
+    },
+    {
+      "date": "2026-06-27",
+      "team1": "Uruguay",
+      "team2": "Spain",
+      "score1": 0,
+      "score2": 1,
+      "stage": "Group Stage",
+      "group": "H",
+      "winner": "Spain"
+    },
+    {
+      "date": "2026-06-28",
+      "team1": "South Africa",
+      "team2": "Canada",
+      "score1": 0,
+      "score2": 1,
+      "stage": "Round of 32",
+      "group": "round_of_32",
+      "winner": "Canada"
+    },
+    {
+      "date": "2026-06-29",
+      "team1": "Brazil",
+      "team2": "Japan",
+      "score1": 2,
+      "score2": 1,
+      "stage": "Round of 32",
+      "group": "round_of_32",
+      "winner": "Brazil"
+    },
+    {
+      "date": "2026-06-29",
+      "team1": "Germany",
+      "team2": "Paraguay",
+      "score1": 1,
+      "score2": 1,
+      "penalty_winner": "Paraguay",
+      "stage": "Round of 32",
+      "group": "round_of_32",
+      "winner": "Paraguay"
+    },
+    {
+      "date": "2026-06-30",
+      "team1": "Netherlands",
+      "team2": "Morocco",
+      "score1": 1,
+      "score2": 1,
+      "penalty_winner": "Morocco",
+      "stage": "Round of 32",
+      "group": "round_of_32",
+      "winner": "Morocco"
+    },
+    {
+      "date": "2026-06-30",
+      "team1": "France",
+      "team2": "Sweden",
+      "score1": 3,
+      "score2": 0,
+      "stage": "Round of 32",
+      "group": "round_of_32",
+      "winner": "France"
+    },
+    {
+      "date": "2026-06-30",
+      "team1": "Ivory Coast",
+      "team2": "Norway",
+      "score1": 1,
+      "score2": 2,
+      "stage": "Round of 32",
+      "group": "round_of_32",
+      "winner": "Norway"
+    },
+    {
+      "date": "2026-07-01",
+      "team1": "Mexico",
+      "team2": "Ecuador",
+      "score1": 2,
+      "score2": 0,
+      "stage": "Round of 32",
+      "group": "Knockout",
+      "winner": "Mexico"
+    },
+    {
+      "date": "2026-07-01",
+      "team1": "England",
+      "score1": 2,
+      "score2": 1,
+      "team2": "Congo DR",
+      "stage": "Round of 32",
+      "status": "completed",
+      "notes": "Match #85",
+      "winner": "England"
+    },
+    {
+      "date": "2026-07-01",
+      "team1": "Belgium",
+      "score1": 3,
+      "score2": 2,
+      "team2": "Senegal",
+      "stage": "Round of 32",
+      "status": "completed",
+      "notes": "Match #87, AET",
+      "winner": "Belgium"
+    },
+    {
+      "date": "2026-07-02",
+      "team1": "USA",
+      "score1": 2,
+      "score2": 0,
+      "team2": "Bosnia & Herzegovina",
+      "stage": "Round of 32",
+      "status": "completed",
+      "notes": "Match #88",
+      "winner": "USA"
+    },
+    {
+      "date": "2026-07-02",
+      "team1": "Spain",
+      "team2": "Austria",
+      "score1": 3,
+      "score2": 0,
+      "stage": "Round of 32",
+      "group": "round_of_32",
+      "winner": "Spain"
+    },
+    {
+      "date": "2026-07-02",
+      "team1": "Portugal",
+      "team2": "Croatia",
+      "score1": 2,
+      "score2": 1,
+      "stage": "Round of 32",
+      "group": "round_of_32",
+      "winner": "Portugal"
+    },
+    {
+      "date": "2026-07-03",
+      "team1": "Switzerland",
+      "team2": "Algeria",
+      "score1": 2,
+      "score2": 0,
+      "stage": "Round of 32",
+      "group": "round_of_32",
+      "winner": "Switzerland"
+    },
+    {
+      "date": "2026-07-03",
+      "team1": "Australia",
+      "team2": "Egypt",
+      "score1": 1,
+      "score2": 1,
+      "penalty_winner": "Egypt",
+      "stage": "Round of 32",
+      "group": "round_of_32",
+      "winner": "Egypt"
+    },
+    {
+      "date": "2026-07-03",
+      "team1": "Argentina",
+      "team2": "Cape Verde Islands",
+      "score1": 3,
+      "score2": 2,
+      "stage": "Round of 32",
+      "group": "round_of_32",
+      "winner": "Argentina",
+      "notes": "AET"
+    },
+    {
+      "date": "2026-07-04",
+      "team1": "Colombia",
+      "team2": "Ghana",
+      "score1": 1,
+      "score2": 0,
+      "stage": "Round of 32",
+      "group": "round_of_32",
+      "winner": "Colombia"
+    },
+    {
+      "date": "2026-07-04",
+      "team1": "Paraguay",
+      "team2": "France",
+      "score1": 0,
+      "score2": 1,
+      "stage": "Round of 16",
+      "group": "round_of_16",
+      "winner": "France"
+    },
+    {
+      "date": "2026-07-04",
+      "team1": "Canada",
+      "team2": "Morocco",
+      "score1": 0,
+      "score2": 3,
+      "stage": "Round of 16",
+      "group": "round_of_16",
+      "winner": "Morocco"
+    },
+    {
+      "date": "2026-07-05",
+      "team1": "Brazil",
+      "team2": "Norway",
+      "score1": 1,
+      "score2": 2,
+      "stage": "Round of 16",
+      "group": "round_of_16",
+      "winner": "Norway"
+    },
+    {
+      "date": "2026-07-06",
+      "team1": "Mexico",
+      "team2": "England",
+      "score1": 2,
+      "score2": 3,
+      "stage": "Round of 16",
+      "group": "round_of_16",
+      "winner": "England"
+    },
+    {
+      "date": "2026-07-06",
+      "team1": "Portugal",
+      "team2": "Spain",
+      "score1": 0,
+      "score2": 1,
+      "stage": "Round of 16",
+      "group": "round_of_16",
+      "winner": "Spain"
+    },
+    {
+      "date": "2026-07-07",
+      "team1": "USA",
+      "team2": "Belgium",
+      "score1": 1,
+      "score2": 4,
+      "stage": "Round of 16",
+      "group": "round_of_16",
+      "winner": "Belgium"
+    },
+    {
+      "date": "2026-07-19",
+      "team1": "Spain",
+      "team2": "Argentina",
+      "score1": 1,
+      "score2": 0,
+      "stage": "Final",
+      "group": "final",
+      "winner": "Spain"
+    }
+  ],
+  "updated": "2026-09-19T15:25:00+08:00"
+}

@@ -1,0 +1,39 @@
+name: report-blocker
+description: '上报阻塞问题：记录我解决不了的问题，交给中枢跟进'
+type: python
+entry: report-blocker.py
+params:
+  agent:
+    type: string
+    required: true
+    description: '上报人（哪个 agent）'
+    enum: [main, code-expert, data-analyst, doc-writer, video-producer]
+  task:
+    type: string
+    required: true
+    description: 哪个任务里遇到的
+  issue:
+    type: string
+    required: true
+    description: 问题是什么
+  tried:
+    type: string
+    required: true
+    description: 你试过什么、查到什么
+  impact:
+    type: string
+    required: true
+    description: 影响是什么（为什么干不下去）
+  suggestion:
+    type: string
+    required: false
+    description: 你的建议（可选）
+  list:
+    type: boolean
+    required: false
+    description: 查看自己的上报记录
+timeout: 60
+risk: low
+approval: auto
+generated_by: legacybridge-pipeline/phase0
+reviewed_by: nix-2026-12-18

@@ -1,0 +1,33 @@
+name: close-linked-verifications
+description: '自动封装: close-linked-verifications.py'
+type: python
+entry: ../ws-link/scripts/x/close-linked-verifications.py
+params:
+  code:
+    type: string
+    required: true
+    description: 6 位标的代码，如 002245
+  price:
+    type: string
+    required: false
+    description: 清仓价
+  pnl:
+    type: string
+    required: false
+    description: 已实现盈亏，如 -258
+  date:
+    type: string
+    required: false
+    description: '来源: argparse'
+  reason:
+    type: string
+    required: false
+    description: '来源: argparse'
+  dry-run:
+    type: boolean
+    required: false
+    description: '来源: argparse'
+timeout: 300
+risk: low
+approval: auto
+generated_by: legacybridge-pipeline/phase0

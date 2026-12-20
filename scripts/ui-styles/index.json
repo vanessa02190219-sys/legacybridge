@@ -1,0 +1,146 @@
+{
+  "web": {
+    "label": "网页端",
+    "repos": "ant-design 100k★ / element 53k★ / semi-design 10k★ / arco-design 5.7k★ / fluentui 20k★",
+    "sets": [
+      {
+        "id": "antd-blue",
+        "name": "AntD 企业蓝",
+        "file": "F:\\hermes-data\\legacybridge\\scripts\\ui-styles\\web\\antd-blue.css",
+        "note": "官方默认蓝，Enterprise 中性灰阶，圆角 6px，布局严密"
+      },
+      {
+        "id": "semi-fresh",
+        "name": "Semi 清风",
+        "file": "F:\\hermes-data\\legacybridge\\scripts\\ui-styles\\web\\semi-fresh.css",
+        "note": "抖音 Semi，更亮的蓝 + 10px 大圆角，呼吸感强"
+      },
+      {
+        "id": "arco-green",
+        "name": "Arco 极光",
+        "file": "F:\\hermes-data\\legacybridge\\scripts\\ui-styles\\web\\arco-green.css",
+        "note": "字节 Arco，冷灰阶 + 极光绿主强调"
+      },
+      {
+        "id": "element-warm",
+        "name": "Element 暖白",
+        "file": "F:\\hermes-data\\legacybridge\\scripts\\ui-styles\\web\\element-warm.css",
+        "note": "饿了么 Element，锐利 4px 圆角，传统后台风"
+      },
+      {
+        "id": "fluent-soft",
+        "name": "Fluent 柔和",
+        "file": "F:\\hermes-data\\legacybridge\\scripts\\ui-styles\\web\\fluent-soft.css",
+        "note": "微软 Fluent，暖灰底 + 微软蓝，Office 质感"
+      }
+    ]
+  },
+  "app": {
+    "label": "移动 APP",
+    "repos": "vant 24k★ / antd-mobile 12k★ / nutui 6.5k★ / cube-ui 9k★ / uni-app 41k★",
+    "sets": [
+      {
+        "id": "vant-blue",
+        "name": "Vant 有赞蓝",
+        "file": "F:\\hermes-data\\legacybridge\\scripts\\ui-styles\\app\\vant-blue.css",
+        "note": "Vant 官方默认，电商蓝，圆角适中"
+      },
+      {
+        "id": "nutui-red",
+        "name": "NutUI 京东红",
+        "file": "F:\\hermes-data\\legacybridge\\scripts\\ui-styles\\app\\nutui-red.css",
+        "note": "京东渐变红（fa2c19→fa6419），促销氛围"
+      },
+      {
+        "id": "antd-mobile-c",
+        "name": "antd-mobile 青",
+        "file": "F:\\hermes-data\\legacybridge\\scripts\\ui-styles\\app\\antd-mobile-c.css",
+        "note": "蚂蚁移动端，大圆角 12px，拇指友好"
+      },
+      {
+        "id": "cube-orange",
+        "name": "Cube 滴滴橙",
+        "file": "F:\\hermes-data\\legacybridge\\scripts\\ui-styles\\app\\cube-orange.css",
+        "note": "滴滴出行橙 fc9153，打车/出行氛围"
+      },
+      {
+        "id": "uni-green",
+        "name": "uni 微信绿",
+        "file": "F:\\hermes-data\\legacybridge\\scripts\\ui-styles\\app\\uni-green.css",
+        "note": "Weixin 生态绿 07c160，跨端小程序母色"
+      }
+    ]
+  },
+  "miniprogram": {
+    "label": "微信小程序",
+    "repos": "weui 27k★（微信官方） / tdesign-miniprogram / nutui / vant-weapp / uni-app",
+    "sets": [
+      {
+        "id": "weui-classic",
+        "name": "WeUI 经典",
+        "file": "F:\\hermes-data\\legacybridge\\scripts\\ui-styles\\miniprogram\\weui-classic.css",
+        "note": "微信官方规范，列表分组 #ededed 底，微信绿"
+      },
+      {
+        "id": "weui-dark",
+        "name": "WeUI 深色",
+        "file": "F:\\hermes-data\\legacybridge\\scripts\\ui-styles\\miniprogram\\weui-dark.css",
+        "note": "微信暗色模式官方值（@CARE_DARK_BG 系列）"
+      },
+      {
+        "id": "tdesign-brand",
+        "name": "TDesign 品牌蓝",
+        "file": "F:\\hermes-data\\legacybridge\\scripts\\ui-styles\\miniprogram\\tdesign-brand.css",
+        "note": "腾讯企业级 tdesign，品牌蓝 0052d9，小程序官方组件库之一"
+      },
+      {
+        "id": "gov-blue",
+        "name": "政务蓝",
+        "file": "F:\\hermes-data\\legacybridge\\scripts\\ui-styles\\miniprogram\\gov-blue.css",
+        "note": "政务小程序惯例：沉稳蓝 + 冷白，圆角收敛"
+      },
+      {
+        "id": "care-brand",
+        "name": "WeUI 关爱绿",
+        "file": "F:\\hermes-data\\legacybridge\\scripts\\ui-styles\\miniprogram\\care-brand.css",
+        "note": "取自 weui care-light.less 真实值，品牌绿更饱和，对比更高"
+      }
+    ]
+  },
+  "wechat": {
+    "label": "公众号 H5",
+    "repos": "weui（公众号同源） / 微信 JS-SDK 视觉规范 / WeChatSD",
+    "sets": [
+      {
+        "id": "mp-article",
+        "name": "公众号正文",
+        "file": "F:\\hermes-data\\legacybridge\\scripts\\ui-styles\\wechat\\mp-article.css",
+        "note": "微信文章内链蓝 576b95，行距宽松，阅读器风格"
+      },
+      {
+        "id": "mp-menu",
+        "name": "公众号菜单",
+        "file": "F:\\hermes-data\\legacybridge\\scripts\\ui-styles\\wechat\\mp-menu.css",
+        "note": "公众号自定义菜单绿 1aad19，轻量层次"
+      },
+      {
+        "id": "mp-pay",
+        "name": "微信支付",
+        "file": "F:\\hermes-data\\legacybridge\\scripts\\ui-styles\\wechat\\mp-pay.css",
+        "note": "微信支付绿 09bb07，收银台可信感"
+      },
+      {
+        "id": "mp-redpacket",
+        "name": "红包红",
+        "file": "F:\\hermes-data\\legacybridge\\scripts\\ui-styles\\wechat\\mp-redpacket.css",
+        "note": "微信红包 fa5151（官方新红），节日/营销场景"
+      },
+      {
+        "id": "mp-corp",
+        "name": "企业微信蓝",
+        "file": "F:\\hermes-data\\legacybridge\\scripts\\ui-styles\\wechat\\mp-corp.css",
+        "note": "企微 0082ef，B 端办公场景"
+      }
+    ]
+  }
+}

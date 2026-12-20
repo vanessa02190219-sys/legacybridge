@@ -1,0 +1,13 @@
+/* 来源: 企业微信官方 | 企微 0082ef，B 端办公场景 */
+:root.mp-corp {
+  --bg: #f6f8fa;
+  --panel: #ffffff;
+  --panel2: #eff3f7;
+  --text: #24272c;
+  --text2: #8a939e;
+  --accent: #0082ef;
+  --accent-weak: #e6f3fe;
+  --line: #e3e8ee;
+  --radius: 8px;
+  --on-accent: #fff;
+}

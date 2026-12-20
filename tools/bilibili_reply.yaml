@@ -1,0 +1,15 @@
+name: bilibili_reply
+description: '自动封装: bilibili_reply.py'
+type: python
+entry: bilibili_reply.py
+params: {}
+timeout: 300
+risk: medium
+approval: manual
+generated_by: legacybridge-pipeline/phase0
+invocation: batch
+frontend_hint: 单次批处理：前端显示「执行」按钮 + 结果预览
+audit_credentials:
+- '(开源脱敏) 凭据已移至环境变量，见 .env.example'
+- '(开源脱敏) 凭据已移至环境变量，见 .env.example'
+audit_warning: 发现 2 处凭据硬编码，接入前必须先移入环境变量/密钥库

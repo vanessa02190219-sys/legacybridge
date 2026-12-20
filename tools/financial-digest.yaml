@@ -1,0 +1,9 @@
+name: financial-digest
+description: '自动封装: financial-digest.py'
+type: python
+entry: financial-digest.py
+params: {}
+timeout: 300
+risk: low
+approval: auto
+generated_by: legacybridge-pipeline/phase0

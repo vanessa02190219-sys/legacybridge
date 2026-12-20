@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# 密钥与环境（真实凭据绝不入库）
+.env
+
+# 模型权重（1.5GB，不进 git）
+models/
+
+# 运行时数据
+logs/*.sqlite
+logs/*.sqlite-journal
+logs/*.log
+logs/executions.jsonl
+
+# 前端
+frontend/node_modules/
+
+# 构建产物（vite 产物 gateway/static 保留，便于免 node 部署）
+frontend/dist/
+
+# 系统杂项
+.DS_Store
+Thumbs.db

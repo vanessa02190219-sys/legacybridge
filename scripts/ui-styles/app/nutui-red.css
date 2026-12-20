@@ -1,0 +1,13 @@
+/* 来源: jdf2e/nutui | 京东渐变红（fa2c19→fa6419），促销氛围 */
+:root.nutui-red {
+  --bg: #f4f4f4;
+  --panel: #ffffff;
+  --panel2: #f5f5f5;
+  --text: #1a1a1a;
+  --text2: #808080;
+  --accent: #fa2c19;
+  --accent-weak: #ffece8;
+  --line: #eaeaea;
+  --radius: 8px;
+  --on-accent: #fff;
+}

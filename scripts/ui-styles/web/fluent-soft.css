@@ -1,0 +1,13 @@
+/* 来源: microsoft/fluentui | 微软 Fluent，暖灰底 + 微软蓝，Office 质感 */
+:root.fluent-soft {
+  --bg: #faf9f8;
+  --panel: #ffffff;
+  --panel2: #f3f2f1;
+  --text: #323130;
+  --text2: #605e5c;
+  --accent: #0078d4;
+  --accent-weak: #deecf9;
+  --line: #edebe9;
+  --radius: 8px;
+  --on-accent: #fff;
+}

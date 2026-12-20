@@ -1,0 +1,13 @@
+/* 来源: arco-design/arco-design | 字节 Arco，冷灰阶 + 极光绿主强调 */
+:root.arco-green {
+  --bg: #f2f3f5;
+  --panel: #ffffff;
+  --panel2: #f7f8fa;
+  --text: #1d2129;
+  --text2: #86909c;
+  --accent: #00b42a;
+  --accent-weak: #e8ffea;
+  --line: #e5e6eb;
+  --radius: 8px;
+  --on-accent: #fff;
+}

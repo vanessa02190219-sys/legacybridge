@@ -1,0 +1,13 @@
+/* 来源: youzan/vant | Vant 官方默认，电商蓝，圆角适中 */
+:root.vant-blue {
+  --bg: #f7f8fa;
+  --panel: #ffffff;
+  --panel2: #f2f3f5;
+  --text: #323233;
+  --text2: #969799;
+  --accent: #1989fa;
+  --accent-weak: #e8f4ff;
+  --line: #ebedf0;
+  --radius: 8px;
+  --on-accent: #fff;
+}

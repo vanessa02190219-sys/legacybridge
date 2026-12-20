@@ -1,0 +1,11 @@
+name: world-cup-predictor
+description: '自动封装: world-cup-predictor.py'
+type: python
+entry: world-cup-predictor.py
+params: {}
+timeout: 300
+risk: low
+approval: auto
+generated_by: legacybridge-pipeline/phase0
+invocation: batch
+frontend_hint: 单次批处理：前端显示「执行」按钮 + 结果预览

@@ -1,0 +1,13 @@
+/* 来源: 微信红包官方视觉 | 微信红包 fa5151（官方新红），节日/营销场景 */
+:root.mp-redpacket {
+  --bg: #f2f2f2;
+  --panel: #ffffff;
+  --panel2: #faf0f0;
+  --text: #3a3a3a;
+  --text2: #999999;
+  --accent: #fa5151;
+  --accent-weak: #feecec;
+  --line: #e5d5d5;
+  --radius: 10px;
+  --on-accent: #fff;
+}

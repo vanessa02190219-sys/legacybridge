@@ -1,0 +1,13 @@
+/* 来源: 微信官方内容排版规范 | 微信文章内链蓝 576b95，行距宽松，阅读器风格 */
+:root.mp-article {
+  --bg: #ffffff;
+  --panel: #ffffff;
+  --panel2: #f7f7f7;
+  --text: rgba(0,0,0,0.9);
+  --text2: rgba(0,0,0,0.5);
+  --accent: #576b95;
+  --accent-weak: #eef2f8;
+  --line: rgba(0,0,0,0.08);
+  --radius: 4px;
+  --on-accent: #fff;
+}

@@ -1,0 +1,13 @@
+/* 来源: Tencent/weui（微信官方设计团队） | 微信官方规范，列表分组 #ededed 底，微信绿 */
+:root.weui-classic {
+  --bg: #ededed;
+  --panel: #ffffff;
+  --panel2: #f7f7f7;
+  --text: #000000;
+  --text2: rgba(0,0,0,0.6);
+  --accent: #07c160;
+  --accent-weak: #e6f9ee;
+  --line: rgba(0,0,0,0.1);
+  --radius: 8px;
+  --on-accent: #fff;
+}

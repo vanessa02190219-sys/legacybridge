@@ -1,0 +1,13 @@
+/* 来源: dcloudio/uni-app | Weixin 生态绿 07c160，跨端小程序母色 */
+:root.uni-green {
+  --bg: #f5f6f8;
+  --panel: #ffffff;
+  --panel2: #f1f3f6;
+  --text: #2c2c2c;
+  --text2: #8f9399;
+  --accent: #07c160;
+  --accent-weak: #e6f9ee;
+  --line: #e4e7eb;
+  --radius: 10px;
+  --on-accent: #fff;
+}

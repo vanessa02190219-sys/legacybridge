@@ -1,0 +1,13 @@
+/* 来源: Tencent/weui（官方 dark 适配） | 微信暗色模式官方值（@CARE_DARK_BG 系列） */
+:root.weui-dark {
+  --bg: #111111;
+  --panel: #1e1e1e;
+  --panel2: #262626;
+  --text: rgba(255,255,255,0.8);
+  --text2: rgba(255,255,255,0.5);
+  --accent: #07c160;
+  --accent-weak: #103b23;
+  --line: rgba(255,255,255,0.1);
+  --radius: 8px;
+  --on-accent: #fff;
+}

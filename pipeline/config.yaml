@@ -1,0 +1,18 @@
+# LegacyBridge Phase 0 封装管线配置
+# LLM 走 OpenAI 兼容接口，换模型只改这里
+llm:
+  base_url: "http://127.0.0.1:8091/v1"   # llama.cpp server (start-server.bat 启动；8081 被占)
+  model: "qwen3-8b-q4"
+  api_key: "none"                         # 本地端点不需要
+  temperature: 0.1                        # 结构化输出，低温
+  timeout: 300                            # CPU 推理慢，长源码放宽
+
+pipeline:
+  output_dir: "tools"
+  logs_dir: "logs"
+  default_timeout: 300
+
+intent:
+  confidence_threshold: 0.6   # 初值宁可多反问；M8 用测试集校准后写死并注明日期
+  token_ttl_sec: 300          # confirm_token 5 分钟
+  # calibrated: null          # M8 填 YYYY-MM-DD

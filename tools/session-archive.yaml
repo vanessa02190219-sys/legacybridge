@@ -1,0 +1,11 @@
+name: session-archive
+description: '自动封装: session-archive.sh'
+type: shell
+entry: session-archive.sh
+params: {}
+timeout: 300
+risk: low
+approval: auto
+generated_by: legacybridge-pipeline/phase0
+invocation: cron
+frontend_hint: 周期任务：前端显示「立即执行一次」+ 最近运行记录，不做定时配置（定时归原 crontab 管）
